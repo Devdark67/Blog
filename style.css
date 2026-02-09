@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(to bottom, #0a0a0a, #1a1a1a);
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #111;
+  border-bottom: 2px solid #8000ff;
+}
+
+header h1 {
+  color: #fff;
+  font-size: 24px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #8000ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.latest-posts {
+  text-align: center;
+  padding: 40px;
+}
+
+.latest-posts h2 {
+  font-size: 36px;
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+.latest-posts button {
+  background: transparent;
+  border: 2px solid #8000ff;
+  color: #8000ff;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.articles {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+}
+
+.card {
+  background-color: #111;
+  border: 2px solid #8000ff;
+  padding: 20px;
+  width: 25%;
+  box-shadow: 0 0 10px #8000ff;
+}
+
+.card h3 {
+  color: #8000ff;
+}
+
+.card p {
+  color: #00f0ff;
+}
+
+.card button {
+  background: transparent;
+  border: 2px solid #8000ff;
+  color: #8000ff;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.about {
+  padding: 40px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 32px;
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+.about p {
+  color: #8000ff;
+}
+button:hover {
+  box-shadow: 0 0 10px #8000ff, 0 0 20px #8000ff;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+.card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+@keyframes pulseGlow {
+  0% {
+    text-shadow: 0 0 10px #00f0ff;
+  }
+  50% {
+    text-shadow: 0 0 20px #00f0ff;
+  }
+  100% {
+    text-shadow: 0 0 10px #00f0ff;
+  }
+}
+
+.latest-posts h2,
+.about h2 {
+  animation: pulseGlow 2s infinite;
+}
+.card, .latest-posts, .about {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
